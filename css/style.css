@@ -9,11 +9,9 @@
     --deep-green: #19332d;
     --bright-lime: #c9ff3f;
     --bright-teal: #53e2cf;
-    --warm-coral: #ff8765;
 }
 
 html, body {
-    width: 100%;
     min-height: 100vh;
 }
 
@@ -26,17 +24,12 @@ body {
     flex-direction: column;
 }
 
-header {
-    width: 100%;
-}
-
 nav {
     background: linear-gradient(110deg, #142720, #28443a);
     padding: 14px 0;
     position: sticky;
     top: 0;
     z-index: 100;
-    width: 100%;
     border-bottom: 4px solid var(--bright-lime);
     box-shadow: 0 5px 18px rgba(20, 39, 32, 0.22);
 }
@@ -61,6 +54,11 @@ nav a {
 
 nav a:hover {
     text-decoration: none;
+}
+
+nav a:focus-visible {
+    outline: 3px solid var(--bright-teal);
+    outline-offset: 3px;
 }
 
 .container {
@@ -245,7 +243,7 @@ footer {
     margin-top: 25px;
 }
 
-table.horari {
+.horari {
     width: 100%;
     border-collapse: separate;
     border-spacing: 3px;
@@ -259,7 +257,7 @@ table.horari {
     box-shadow: 0 8px 0 rgba(25, 51, 45, 0.1), 0 14px 28px rgba(25, 51, 45, 0.16);
 }
 
-table.horari th {
+.horari th {
     background: var(--deep-green);
     color: #fff;
     padding: 10px 8px;
@@ -269,7 +267,7 @@ table.horari th {
     border-radius: 7px;
 }
 
-table.horari td {
+.horari td {
     border: 2px solid #fff;
     padding: 10px 8px;
     vertical-align: middle;
@@ -280,57 +278,27 @@ table.horari td {
     color: var(--ink);
 }
 
-table.horari td.hora {
+.horari td.hora {
     font-weight: bold;
     text-align: left;
     width: 130px;
     white-space: nowrap;
 }
 
-table.horari td.buit {
+.horari td.buit {
     background-color: #eaffad;
     text-align: center;
     color: var(--ink);
     font-style: italic;
 }
 
-table.horari td.angles { background-color: #9cd5d7; }
-table.horari td.modul-opt { background-color: #c165b0; color: #fff; }
-table.horari td.muntatge { background-color: #ffd7c9; }
-table.horari td.xarxes { background-color: #b0796b; color: #fff; }
-table.horari td.aplicacions { background-color: #c6de90; }
-table.horari td.tutoria { background-color: #cd68b8; color: #fff; }
-table.horari td.digitalit { background-color: #d7e0aa; }
-table.horari td.itinerari { background-color: #64fba1; }
-table.horari td.sosten { background-color: #cdb5f1; }
-table.horari td.sistemes { background-color: #fa65e3; color: #fff; }
-
-@media (max-width: 700px) {
-    nav ul {
-        flex-direction: column;
-        align-items: center;
-        gap: 14px;
-    }
-
-    .contact-panel {
-        padding: 10px 11px 22px;
-    }
-
-    .contact-field {
-        padding: 10px;
-    }
-
-    .galeria img,
-    .galeria.home img {
-        width: 140px;
-        height: 140px;
-    }
-
-    h1 {
-        font-size: 2rem;
-    }
-
-    table.horari {
-        font-size: 0.85rem;
-    }
-}
+.horari td.angles { background-color: #9cd5d7; }
+.horari td.modul-opt { background-color: #c165b0; color: #fff; }
+.horari td.muntatge { background-color: #ffd7c9; }
+.horari td.xarxes { background-color: #b0796b; color: #fff; }
+.horari td.aplicacions { background-color: #c6de90; }
+.horari td.tutoria { background-color: #cd68b8; color: #fff; }
+.horari td.digitalit { background-color: #d7e0aa; }
+.horari td.itinerari { background-color: #64fba1; }
+.horari td.sosten { background-color: #cdb5f1; }
+.horari td.sistemes { background-color: #fa65e3; color: #fff; }
