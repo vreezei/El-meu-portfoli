@@ -1,0 +1,435 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --ink: #172622;
+    --deep-green: #19332d;
+    --bright-lime: #c9ff3f;
+    --bright-teal: #53e2cf;
+}
+
+html, body {
+    min-height: 100vh;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #eafff5;
+    color: var(--ink);
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    background: linear-gradient(110deg, #142720, #28443a);
+    padding: 8px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 4px solid var(--bright-lime);
+    box-shadow: 0 5px 18px rgba(20, 39, 32, 0.22);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+nav .avatar {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    background-color: #fff;
+    color: var(--deep-green);
+    font-size: 0.8rem;
+    font-weight: bold;
+    overflow: hidden;
+}
+
+nav .avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.15rem;
+    font-weight: normal;
+    display: block;
+    padding: 7px 13px;
+}
+
+nav a:hover {
+    text-decoration: none;
+}
+
+nav a:focus-visible {
+    outline: 3px solid var(--bright-teal);
+    outline-offset: 3px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 40px 30px 60px;
+    flex: 1;
+    width: 100%;
+}
+
+h1 {
+    font-size: 2.6rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: var(--ink);
+    text-shadow: 2px 2px 0 rgba(255, 255, 255, 0.9);
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin: 35px 0 18px;
+    padding-left: 12px;
+    border-left: 5px solid var(--bright-lime);
+    color: var(--deep-green);
+}
+
+.sobre-mi-page h2 {
+    padding-left: 0;
+    border-left: 0;
+}
+
+.categories-page h2 {
+    padding-left: 0;
+    border-left: 0;
+}
+
+p {
+    max-width: 700px;
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 20px 0 30px;
+}
+
+.galeria img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 4px solid #fff;
+    box-shadow: 0 7px 0 rgba(25, 51, 45, 0.12), 0 12px 24px rgba(25, 51, 45, 0.2);
+}
+
+.galeria.home img {
+    width: 180px;
+    height: 180px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0.78);
+    border-radius: 14px;
+    padding: 25px 28px;
+    max-width: 380px;
+    box-shadow: 0 7px 0 rgba(25, 51, 45, 0.1), 0 12px 25px rgba(25, 51, 45, 0.14);
+    font-size: 1rem;
+    line-height: 1.55;
+    border: 3px solid #fff;
+}
+
+.contact-panel {
+    width: 520px;
+    max-width: 100%;
+    padding: 10px 11px 26px;
+}
+
+.contact-panel h1 {
+    margin-bottom: 22px;
+}
+
+.contact-form {
+    display: grid;
+    gap: 12px;
+}
+
+.contact-field {
+    display: grid;
+    gap: 6px;
+    padding: 8px;
+    background: var(--bright-lime);
+    border: 1px solid #d6d6d6;
+}
+
+.contact-field label {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 8px;
+    border: 1px solid #d6d6d6;
+    background: #fff;
+    color: var(--ink);
+    font: 1rem Arial, sans-serif;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    font-style: italic;
+}
+
+.contact-form textarea {
+    min-height: 110px;
+    resize: vertical;
+    font: 1rem monospace;
+}
+
+.contact-form button {
+    justify-self: start;
+    margin-top: 5px;
+    padding: 8px 12px;
+    border: 1px solid #d6d6d6;
+    background: #fff;
+    color: var(--ink);
+    font: 1rem Arial, sans-serif;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #f7f7f7;
+}
+
+.contact-feedback {
+    margin: 8px 0 0;
+    color: #b00020;
+    font-size: 1rem;
+}
+
+a {
+    color: #682185;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background: linear-gradient(110deg, #142720, #28443a);
+    color: #ffffff;
+    text-align: center;
+    padding: 22px 20px;
+    width: 100%;
+    font-size: 0.95rem;
+    margin-top: auto;
+    border-top: 4px solid var(--bright-lime);
+    box-shadow: 0 -5px 16px rgba(201, 255, 63, 0.28);
+}
+
+/* ========== HORARI ========== */
+.horari-wrapper {
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+.horari {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    min-width: 700px;
+    background: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.95rem;
+    border: 1px solid #d6d6d6;
+}
+
+.horari th {
+    background: #fff;
+    color: var(--ink);
+    padding: 8px;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid #d6d6d6;
+}
+
+.horari td {
+    border: 1px solid #d6d6d6;
+    padding: 8px 10px;
+    vertical-align: middle;
+    text-align: left;
+    height: auto;
+    background-color: #fff;
+    color: var(--ink);
+}
+
+.horari td.hora {
+    font-weight: normal;
+    text-align: center;
+    width: 130px;
+    white-space: nowrap;
+    background: #fff;
+}
+
+.horari td.buit {
+    background-color: #f7f7f7;
+    text-align: center;
+    color: var(--ink);
+}
+
+.horari td.angles { background-color: #9cd5d7; }
+.horari td.modul-opt { background-color: #c165b0; color: #fff; }
+.horari td.muntatge { background-color: #ffd7c9; }
+.horari td.xarxes { background-color: #b0796b; color: #fff; }
+.horari td.aplicacions { background-color: #c6de90; }
+.horari td.tutoria { background-color: #cd68b8; color: #fff; }
+.horari td.digitalit { background-color: #d7e0aa; }
+.horari td.itinerari { background-color: #64fba1; }
+.horari td.sosten { background-color: #cdb5f1; }
+.horari td.sistemes { background-color: #fa65e3; color: #fff; }
+
+/* ========== CALENDARIS ========== */
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 28px 0 22px;
+}
+
+.calendar-card {
+    min-width: 0;
+    padding: 16px;
+    background: #fff;
+    border: 1px solid #8bb9a7;
+    border-radius: 4px;
+    box-shadow: 0 6px 18px rgba(20, 70, 55, 0.1);
+}
+
+.calendar {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    border: 1px solid #8bb9a7;
+    font-variant-numeric: tabular-nums;
+}
+
+.calendar caption {
+    padding: 10px 12px;
+    background: #0d473d;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.calendar caption span {
+    margin-left: 5px;
+    color: #b7ff38;
+    font-size: 0.9rem;
+    font-weight: normal;
+}
+
+.calendar th {
+    padding: 8px 2px;
+    border: 1px solid #8bb9a7;
+    background: #aaff00;
+    color: #103c32;
+    font-size: 0.9rem;
+}
+
+.calendar td {
+    height: 48px;
+    border: 1px solid #8bb9a7;
+    background: #fff;
+    color: var(--ink);
+    font-size: 1.05rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.calendar td.weekend {
+    background: #ffe0d8;
+    color: #a51d10;
+}
+
+.calendar td.holiday-national {
+    background: #e32636;
+    color: #fff;
+}
+
+.calendar td.holiday-autonomic {
+    background: #167a3a;
+    color: #fff;
+}
+
+.calendar td.empty {
+    background: #fff;
+}
+
+@media (max-width: 760px) {
+    .calendar-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .calendaris-page nav ul {
+        flex-wrap: wrap;
+        gap: 4px;
+        padding: 0 8px;
+    }
+
+    .calendaris-page nav a {
+        padding: 6px 8px;
+        font-size: 0.95rem;
+    }
+
+    .calendaris-page nav .avatar {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+@media (max-width: 480px) {
+    .calendar-card {
+        padding: 12px 8px;
+    }
+
+    .calendar td {
+        height: 42px;
+        font-size: 0.95rem;
+    }
+
+    .calendar th {
+        padding: 7px 1px;
+        font-size: 0.8rem;
+    }
+}
